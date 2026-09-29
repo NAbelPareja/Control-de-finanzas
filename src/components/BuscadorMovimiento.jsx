@@ -11,7 +11,7 @@ export const BuscadorMovimiento = ({
     ...categorias.ingresos,
     ...categorias.gastos
   ]
-
+  console.log("todasCategorias", todasCategorias)
   return (
     <div className="flex flex-col px-2 xl:flex-row lg:gap-2 lg:px-5 bg-zinc-800 h-fit justify-between  border-solid border-1 border-zinc-600  rounded-md   py-4">
       <div className="flex flex-col ">
@@ -40,7 +40,9 @@ export const BuscadorMovimiento = ({
           <option value="">Seleccione</option>
           {
             todasCategorias.map( valor => 
-              <option value={valor}>{valor}</option>
+              <option key={valor.id} value={valor.nombre}>
+                {valor.nombre}
+              </option>
             ) 
           }
 

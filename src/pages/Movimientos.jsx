@@ -9,13 +9,13 @@ import { useFormularioMovimiento } from "../hooks/useFormularioMovimiento";
 export const Movimientos = () => {
 
   const categorias = {
-  ingresos: ["Salario", "Freelance", "Inversiones", "Ventas", "Otros"],
+  ingresos: [{id:1, nombre: "Salario"}, {id:2, nombre: "Freelance"}, {id:3, nombre: "Inversiones"}, {id:4, nombre: "Ventas"}, {id:5, nombre: "Otros ingresos"}],
   gastos: [
-    "Vivienda",
-    "Comida",
-    "Pasaje",
-    "Salud",
-    "Otros",
+    {id: 6, nombre: "Vivienda"},
+    {id: 7, nombre: "Comida"},
+    {id: 8, nombre: "Pasaje"},
+    {id: 9, nombre: "Salud"},
+    {id: 10, nombre: "Otros gastos"},
   ],
 };
 

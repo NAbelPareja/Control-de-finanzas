@@ -8,7 +8,7 @@ import { GiReceiveMoney } from "react-icons/gi";
 export const Navbar = () => {
   return (
     //"fixed bottom-0 left-0 w-full bg-zinc-900 border-t border-zinc-700 flex justify-around py-3 md:hidden z-50"
-    <div className="z-1 font-bold px-1 bg-zinc-800 md:bg-transparent  md:py-5 flex flex-row justify-between md:justify-start md:flex-col fixed bottom-0 left-0 w-full md:left-0 md:top-0 md:px-5 lg:px-7 ">
+    <div className="z-1 font-bold px-1 bg-zinc-800 md:bg-transparent md:py-5 flex flex-row justify-between md:justify-start md:flex-col fixed bottom-0 left-0 w-full md:left-0 md:top-0 md:w-fit md:px-5 lg:px-7">
         <div className="pt-3 md:pb-15 text-2xl">
           <div className="flex items-center- gap-2">
             <GiReceiveMoney className="text-1xl md:text-3xl"/>

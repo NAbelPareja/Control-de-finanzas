@@ -19,6 +19,7 @@ export const MovimientoForm = ({
             </label>
             <select
               className="border-solid border-1 border-zinc-600 rounded-md py-2 px-2 w-35 bg-zinc-800"
+              id="tipo"
               name="tipo"
               value={form.tipo}
               onChange={handleInputChange}
@@ -40,9 +41,9 @@ export const MovimientoForm = ({
             >
               <option  value="">Seleccione </option>
               {categorias[form.tipo === "ingreso" ? "ingresos" : "gastos"].map(
-                (categoria, index) => (
-                  <option key={index} value={categoria}>
-                    {categoria}
+                (categoria) => (
+                  <option key={categoria.id} value={categoria.nombre}>
+                    {categoria.nombre}
                   </option>
                 ),
               )}
