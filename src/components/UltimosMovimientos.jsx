@@ -21,9 +21,9 @@ export const UltimosMovimientos = ({ listaMovimientos }) => {
           <div className="flex flex-row items-center">
             <div className="p-2">
               {valor.tipo === "ingreso" ? (
-                  <FaArrowUp className="text-green-400 " />
+                <FaArrowUp className="text-green-400 " />
               ) : (
-                  <FaArrowDown className="text-red-400" />
+                <FaArrowDown className="text-red-400" />
               )}
             </div>
             <div>
@@ -37,11 +37,13 @@ export const UltimosMovimientos = ({ listaMovimientos }) => {
             $ {valor.monto}.00
             <br />
             <span className="text-zinc-400">
-              {formateador
-                .format(new Date(valor.fecha + "T00:00:00"))
-                .replace(".", "")}
+              {valor.fecha
+                ? formateador
+                    .format(new Date(valor.fecha + "T00:00:00"))
+                    .replace(".", "")
+                : "Sin fecha"}
             </span>
-          </h2> 
+          </h2>
         </div>
       ))}
     </div>

@@ -2,13 +2,16 @@ import { FaArrowDown, FaPiggyBank, FaWallet } from "react-icons/fa"
 
 
 export const ResumenMovimientos = ({listaMovimientos}) => {
+    console.log("La lista de movimientos es:", listaMovimientos)
     const ingresosTotal = listaMovimientos.filter((mov) => mov.tipo === "ingreso").reduce((acumulador, valorActual)=>
         acumulador + Number(valorActual.monto),0)
-
+    console.log("La lista de ingresos es:", ingresosTotal)
     const gastosTotal = listaMovimientos.filter( (mov) => mov.tipo === "gasto").reduce((acumulador, valorActual) => 
         acumulador + Number(valorActual.monto), 0)
+    console.log("La lista de gastos es:", gastosTotal)
 
     const saldo = ingresosTotal - gastosTotal
+    console.log("El saldo es:", saldo)
 
     
   return (

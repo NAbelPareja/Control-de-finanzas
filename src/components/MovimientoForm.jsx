@@ -88,6 +88,7 @@ export const MovimientoForm = ({
               id="fecha"
               value={form.fecha}
               onChange={handleInputChange}
+              required
             ></input>
           </div>
         </div>
